@@ -1,32 +1,17 @@
-### Hello There Welcome! 👋
-<!--
-**ParsaBordbar/ParsaBordbar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Hello There, Welcome! 👋
 
 ## 👨🏻‍💻 Who Am I?
-I'm a web Developer, who is interested in coding and computers, specially web, video games and A.I. . 
-I'm also a student in CS ( Studying A.I. ). LOVE to make unique things and designs. 
-Interested in art, cinema and storytelling. Love exploring new fields and Ideas, open to learn new things and have fun in coding! 
+I'm a web developer interested in coding and computers, especially web, video games, and AI.
+I'm also a CS student (studying AI). I love making unique things and designs.
+I'm interested in art, cinema, and storytelling. I love exploring new fields and ideas, and I'm always open to learning new things and having fun with code!
 
 ## 🚀 What Can I Do?
-Well I've three and half years of web-dev, I have experience working with others, write and debug in diferent languages, I've some teaching background and I have my own side projects and interests that, You can check my repos for! . My expertise is web but as a CS student I have other useful skills too. I'm currently learning AI as my major and I have devloped an intrest in devloping vide games.
+I have three and a half years of web development experience. I've worked with others, written and debugged code in different languages, and done some teaching. I also have my own side projects and interests, which you can find in my repos! My expertise is web, but as a CS student I have other useful skills too. I'm currently learning AI as my major, and I've developed an interest in game development.
 
-Looking for contrubiuting more!
+Looking to contribute more!
 
-## 🪛 What Tools I Use? 
- Here is the tools I've experienced working with:
-
+## 🪛 What Tools Do I Use?
+Here are the tools I've worked with:
 ### Front-End Related:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
